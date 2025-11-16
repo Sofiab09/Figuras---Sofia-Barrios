@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Figuras 3D</title>
+
+<!-- ARCHIVO CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div id="grande"></div>
+
+<div class="cuadro" id="infoEsfera">
+    <canvas id="esferaMini"></canvas>
+    <h3>Esfera</h3>
+    <p>Conjunto de puntos a igual distancia del centro. No posee vértices.</p>
+</div>
+
+<div class="cuadro" id="infoCubo">
+    <canvas id="cuboMini"></canvas>
+    <h3>Cubo</h3>
+    <p>Hexaedro con 6 caras cuadradas iguales, 12 aristas y 8 vértices.</p>
+</div>
+
+<div class="cuadro" id="infoPiramide">
+    <canvas id="piramideMini"></canvas>
+    <h3>Pirámide</h3>
+    <p>Sólido con base poligonal y caras triangulares que convergen en un vértice.</p>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="escena.js"></script>
+<script src="esfera.js"></script>
+<script src="cubo.js"></script>
+<script src="piramide.js"></script>
+</body>
+</html>
